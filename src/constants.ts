@@ -5,20 +5,12 @@ export const COLUMNS_DATA: ColumnData[] = [
     title: "Last week",
     cards: [
       {
-        title: "Fix login redirect",
-        description:
-          "Users sometimes land on / after OAuth instead of /dashboard.",
-        tags: ["bug", "auth"],
-        avatars: [
-          "https://i.pravatar.cc/64?img=12",
-          "https://i.pravatar.cc/64?img=32",
-        ],
+        title: "Review scope",
+        description: "Review #390.",
+        tags: ["Due 4/11", "Design"],
       },
       {
-        title: "Refactor API client",
-        description: "Unify fetch wrapper + error handling and retries.",
-        tags: ["tech-debt", "frontend"],
-        avatars: ["https://i.pravatar.cc/64?img=5"],
+        title: "Team retro",
       },
     ],
   },
@@ -26,24 +18,41 @@ export const COLUMNS_DATA: ColumnData[] = [
     title: "This week",
     cards: [
       {
-        title: "Board UI v1",
-        description: "Columns + cards + basic spacing. No drag & drop yet.",
-        tags: ["ui", "react"],
-        avatars: [
-          "https://i.pravatar.cc/64?img=15",
-          "https://i.pravatar.cc/64?img=20",
+        title: "Usability test",
+        description: "Research questions with Caring.",
+        tags: ["Research"],
+        avatars: ["/assets/images/avatar1.png", "/assets/images/avatar2.png"],
+      },
+      {
+        title:
+          "Some extremely long title extremely extremely extremely whythisspecifictitleisneededandwhyitissomuchverylong",
+        description:
+          "Make filterable cards (by tag, assignee, etc). Use Fuse.js? Also add search bar. whythisspecifictitleisneededandwhyitissomuchverylong See how Trello does it. Consider performance. Also consider UX. Also consider design.",
+        tags: [
+          "feature",
+          "filters",
+          "longtagname",
+          "ux",
+          "design",
+          "performance",
+          "researchoranotherreeeeeearschhhveryveryveryverylong",
         ],
-      },
-      {
-        title: "Add tag filters",
-        description: "Filter cards by tag and persist in URL query params.",
-        tags: ["feature", "filters"],
-        avatars: ["https://i.pravatar.cc/64?img=48"],
-      },
-      {
-        title: "Write unit tests",
-        description: "Cover Card and Column rendering; empty states.",
-        tags: ["tests", "vitest"],
+        avatars: [
+          "https://i.pravatar.cc/64?img=1",
+          "https://i.pravatar.cc/64?img=2",
+          "https://i.pravatar.cc/64?img=3",
+          "https://i.pravatar.cc/64?img=4",
+          "https://i.pravatar.cc/64?img=5",
+          "https://i.pravatar.cc/64?img=6",
+          "https://i.pravatar.cc/64?img=7",
+          "https://i.pravatar.cc/64?img=8",
+          "https://i.pravatar.cc/64?img=9",
+          "https://i.pravatar.cc/64?img=10",
+          "https://i.pravatar.cc/64?img=11",
+          "https://i.pravatar.cc/64?img=12",
+          "https://i.pravatar.cc/64?img=13",
+          "https://i.pravatar.cc/64?img=14",
+        ],
       },
     ],
   },
@@ -51,19 +60,10 @@ export const COLUMNS_DATA: ColumnData[] = [
     title: "Next week",
     cards: [
       {
-        title: "Drag & drop",
-        description: "Move cards between columns (dnd-kit).",
-        tags: ["feature", "dnd"],
-        avatars: ["https://i.pravatar.cc/64?img=7"],
-      },
-      {
-        title: "Card details modal",
-        description: "Open card, edit title/desc/tags, assign people.",
-        tags: ["ux", "modal"],
-        avatars: [
-          "https://i.pravatar.cc/64?img=22",
-          "https://i.pravatar.cc/64?img=28",
-        ],
+        title: "Culture workshop",
+        description: "Let’s build a great team.",
+        tags: ["Due 24/11"],
+        avatars: ["/assets/images/avatar1.png"],
       },
     ],
   },

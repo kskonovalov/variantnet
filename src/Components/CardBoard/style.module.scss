@@ -1,8 +1,28 @@
+
+$column-width: 308px;
+$gap: 12px; // using static version to allow the calculation
+$max-columns: 8;
+
 .container {
-  padding: 12px;
-  border-radius: 24px;
-  border: 1px solid rgba(0,0,0,0.05);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+  padding: var(--space-3);
+  border-radius: var(--space-6);
+  border: 1px solid var(--container-border-color);
+  display: grid;
+  gap: $gap;
+  width: 100%;
+  grid-template-columns: 1fr;
+}
+
+@mixin columns($count) {
+  $min-width: $count * $column-width + ($count - 1) * $gap;
+
+  @media (min-width: $min-width) {
+    grid-template-columns: repeat($count, minmax(0, 1fr));
+  }
+}
+
+@for $i from 2 through $max-columns {
+  .container {
+    @include columns($i);
+  }
 }

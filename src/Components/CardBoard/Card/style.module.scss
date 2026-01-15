@@ -1,10 +1,11 @@
 .card {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--space-2);
+  width: 100%;
   background: var(--card-bg);
-  border-radius: 8px;
-  padding: 12px 16px;
+  border-radius: var(--space-2);
+  padding: var(--space-3) var(--space-4);
   border: 1px solid var(--card-border-color);
   box-shadow: var(--card-shadow);
   transition: box-shadow 0.2s ease-in-out;
@@ -15,17 +16,18 @@
 .avatars {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px;
+  gap: var(--space-1);
 }
 .avatar {
-  width: 18px;
-  height: 18px;
+  width: var(--avatar-size);
+  height: var(--avatar-size);
   border-radius: 50%;
   object-fit: cover;
 }
 .title {
   font-weight: 600;
-  font-size: 16px;
+  font-size: var(--space-4);
+  word-break: break-word;
 }
 .link {
   transition: color 0.2s ease-in-out;
@@ -42,22 +44,25 @@
   color: var(--text);
   padding: 0;
   margin: 0;
+  word-break: break-word;
 }
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px;
+  gap: var(--space-1);
 }
 .tag {
   transition: opacity 0.2s ease-in-out;
   background: var(--tag-bg);
-  padding: 4px 10px;
+  padding: var(--space-1) var(--space-2-5);
   font-weight: 500;
   font-size: 14px;
   letter-spacing: -0.4px;
-  border-radius: 8px;
+  border-radius: var(--space-2);
   color: var(--tag-color);
   text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
   &:hover {
     text-decoration: none;
     opacity: 0.8;

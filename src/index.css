@@ -15,24 +15,46 @@
 }
 
 :root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+
   --heading: #212121;
   --text: #5A5A65;
   --link-hover: #5A5A65;
+
+  --container-border-color: rgba(0,0,0,0.05);
+
+  --column-shadow-hover: 0 2px 6px 0 rgba(0,0,0,0.07);
+
   --card-column-bg: #F7F7F7;
   --card-title-bg: #E1E4E8;
   --card-title-color: #4D4D4D;
   --card-bg: #FFFFFF;
   --card-border-color: #DDDDDD;
+
   --tag-bg: #FFDCE0;
   --tag-color: #4D4D4D;
   --card-shadow: 0 2px 6px 0 rgba(0,0,0,0.07);
   --card-shadow-hover: 0 2px 9px 0 rgba(0,0,0,0.1);
+
+  --avatar-size: 18px;
 }
 
 html,
 body {
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body,

@@ -1,12 +1,18 @@
 import Column from "./Column";
 import Card from "./Card";
+import { type ColumnData } from "../../types";
 import styles from "./style.module.scss";
-import { COLUMNS_DATA } from "../../constants";
 
-function CardBoard() {
+type CardBoardProps = {
+  cards: ColumnData[];
+};
+
+function CardBoard(props: CardBoardProps) {
+  const { cards } = props;
+
   return (
     <section className={styles.container}>
-      {COLUMNS_DATA.map((col) => (
+      {cards.map((col) => (
         <Column key={col.title} title={col.title}>
           {col.cards.map((card) => (
             <Card key={`${col.title}-${card.title}`} {...card} />
